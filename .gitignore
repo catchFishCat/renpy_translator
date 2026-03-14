@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+src-tauri/target/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Temporary files
+*.tmp
+*.temp
+
+# Test outputs
+coverage/
+
+# Test files (private)
+test-translate-files/
+
+# Internal documentation
+docs/plans/
+
+# Backup files
+*.bak
+
+# Weird hidden directories
+..dist/
+
+# Error files
+nul
+
+# Tauri specific
+src-tauri/WixTools/
+src-tauri/*.pdb
+src-tauri/*.exe
+
+# Empty directories
+src/components/
